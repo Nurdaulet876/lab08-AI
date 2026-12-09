@@ -1,0 +1,13 @@
+[project]
+name = "shoplearn"
+version = "1.0.0"
+description = "Lab 08: the Lab 07 Q-learner as a program that saves, resumes and evaluates"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[tool.pytest.ini_options]
+# Run from the repository root; makes lab08_core, shoplearn and tests importable
+# without installing the package.
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"

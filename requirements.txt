@@ -1,0 +1,9 @@
+# Exact versions, installed and tested with Python 3.12:
+#   python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# The program needs numpy only; pytest and the lines below it are for the tests.
+numpy==2.5.5
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0
