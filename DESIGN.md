@@ -1,9 +1,5 @@
 # Design notes
 
-
-Replace the guidance below with your own text and **delete the line above**; a file that still carries it counts
-as not written. Short and specific beats long. Every number must be one your own program printed.
-
 ## 1. What the program remembers, and what it recomputes
 
 | Information | Saved in the checkpoint, or recomputed? | Why |
@@ -21,7 +17,7 @@ as not written. Short and specific beats long. Every number must be one your own
 **Why not save only fee, seed and number of days and replay?** The program is deterministic, so
 replay would give the right table today. But:
 
-- *Cost grows with the history.* Training 200 000 days took 5.49 s on our machine; resuming
+- *Cost grows with the history.* Training 200 000 days took 5.49 s on my machine; resuming
   one more day from the checkpoint took 0.39 s, most of it Python start-up and loading numpy.
   With replay every session pays for all earlier sessions again.
 - *Replay is fragile.* It reproduces the table only if every piece of code and library on the way
@@ -42,7 +38,7 @@ replay would give the right table today. But:
   standard library reads it. Plain JSON numbers cannot hold `-inf` or `inf` (the table's illegal
   entries and a constant step size); `float.hex` strings hold them exactly. The checksum turns
   a truncated or hand-edited file into a clear error rather than a wrong table. The file is
-  about 4.5 KB.
+  about 4.9 KB.
 - **Command line library: `argparse`** (standard library).
   *Alternative:* `click` or `typer`.
   *Why:* three subcommands with simple typed options do not need more, and every extra library
@@ -100,7 +96,7 @@ Claude:
 
 - To get the instructions about how to work with data from lab 7.
 
-- To complete the code part, get commnads for checking usability. It produced everything in `shoplearn/` except the bodies of the three functions in `learners.py`,
+- To complete the code part, get commands for checking usability. It produced everything in `shoplearn/` except the bodies of the three functions in `learners.py`,
   which are my own lab 7 code copied unchanged from my lab 7 notebook; all of `tests/`, `.github/workflows/tests.yml`, `requirements.txt`, `pyproject.toml`
   and the additions to `.gitignore`.
 
